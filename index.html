@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио | Холод и код</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background">
+        <div class="aurora aurora-1"></div>
+        <div class="aurora aurora-2"></div>
+        <div class="aurora aurora-3"></div>
+    </div>
+
+    <header class="hero" id="hero">
+        <nav class="nav">
+            <div class="logo">Холод и код</div>
+            <ul class="nav-links">
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#skills">Навыки</a></li>
+                <li><a href="#projects">Проекты</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+        </nav>
+        <div class="hero-body">
+            <div class="hero-text" data-animate="slide-up">
+                <span class="eyebrow">Привет, меня зовут</span>
+                <h1>Лёва</h1>
+                <p>Я учу Rust и Python, подключаю нейросети, чтобы прокачивать программирование, и превращаю сложные темы в визуальные истории.</p>
+                <div class="cta-group">
+                    <a class="btn primary" href="#projects">Показать проекты</a>
+                    <a class="btn ghost" href="#contact">Связаться со мной</a>
+                </div>
+            </div>
+            <div class="hero-visual" data-animate="float-in">
+                <div class="orbital">
+                    <div class="sphere sphere-main"></div>
+                    <div class="sphere sphere-secondary"></div>
+                    <div class="sphere sphere-tertiary"></div>
+                </div>
+                <div class="hero-card glass">
+                    <p class="hero-card-title">Фокус сейчас</p>
+                    <ul>
+                        <li>Rust CLI-проекты</li>
+                        <li>Python-скрипты обучения</li>
+                        <li>Нейронные ассистенты</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section glass" id="about" data-animate="fade-in">
+            <div class="section-header">
+                <span class="section-label">Обо мне</span>
+                <h2>Строю фундамент знаний в холодных тонах</h2>
+            </div>
+            <p>Я комбинирую изучение Rust и Python с нейросетями, чтобы быстрее разбираться в алгоритмах и архитектурах. Собираю собственные учебные симуляторы, веду журнал прогресса и делюсь находками с сообществом «Холод и код».</p>
+            <div class="metrics">
+                <div class="metric">
+                    <span class="metric-value">180+</span>
+                    <span class="metric-label">часов практики</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-value">24</span>
+                    <span class="metric-label">прототипа идей</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-value">5</span>
+                    <span class="metric-label">ML-наставников</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section split" id="skills">
+            <div class="panel glass" data-animate="slide-up">
+                <span class="section-label">Навыки</span>
+                <h2>Знания, которые собираю слоями</h2>
+                <p>Упражняюсь в системном мышлении, консольных инструментах и проверяю идеи с помощью нейросетевых ассистентов.</p>
+                <div class="skill-tags">
+                    <span>Rust</span>
+                    <span>Python</span>
+                    <span>Tokio</span>
+                    <span>Actix</span>
+                    <span>PyTorch</span>
+                    <span>FastAPI</span>
+                    <span>Prompt Engineering</span>
+                    <span>Docker</span>
+                </div>
+            </div>
+            <div class="panel cards" data-animate="fade-in">
+                <article class="skill-card glass">
+                    <h3>Алгоритмы</h3>
+                    <p>Решаю задачи на графы и оптимизацию в Rust, закрепляя паттерны и работу с памятью.</p>
+                </article>
+                <article class="skill-card glass">
+                    <h3>ML-наставники</h3>
+                    <p>Строю кастомные промпты и пайплайны, чтобы нейросети помогали разбираться в новых темах.</p>
+                </article>
+                <article class="skill-card glass">
+                    <h3>Практика</h3>
+                    <p>Фиксирую каждый спринт: пет-проекты, ревью кода и конспекты в формате ледяных карточек.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section projects" id="projects">
+            <div class="section-header" data-animate="slide-up">
+                <span class="section-label">Выборочные проекты</span>
+                <h2>Эксперименты «Холод и код»</h2>
+            </div>
+            <div class="project-carousel">
+                <article class="project-card glass" data-animate="stagger">
+                    <div class="project-top">
+                        <span class="project-tag">Rust CLI</span>
+                        <span class="project-year">2025</span>
+                    </div>
+                    <h3>Glacier CLI</h3>
+                    <p>Инструмент-конспект для терминала: собирает заметки по Rust-книгам и подсказывает синтаксис прямо в консоли.</p>
+                    <a href="#" class="project-link">Подробнее</a>
+                </article>
+                <article class="project-card glass" data-animate="stagger">
+                    <div class="project-top">
+                        <span class="project-tag">Python ML</span>
+                        <span class="project-year">2024</span>
+                    </div>
+                    <h3>FrostTutor</h3>
+                    <p>Нейросетевой ментор, который разжёвывает задачи по Python, предлагает микро-челленджи и следит за прогрессом.</p>
+                    <a href="#" class="project-link">Подробнее</a>
+                </article>
+                <article class="project-card glass" data-animate="stagger">
+                    <div class="project-top">
+                        <span class="project-tag">Learning Lab</span>
+                        <span class="project-year">2024</span>
+                    </div>
+                    <h3>Aurora Notes</h3>
+                    <p>Веб-доcтуп к конспектам обучения с визуальными картами знаний и системой повторений по технике ледяных слоёв.</p>
+                    <a href="#" class="project-link">Подробнее</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <section class="section contact glass" id="contact" data-animate="fade-in">
+        <div class="contact-content">
+            <span class="section-label">Контакты</span>
+            <h2>Давайте прокачаем код вместе</h2>
+            <p>Готов к pair-programming, коллаборациям и обсуждению pet-проектов. Поделюсь опытом работы с нейросетями для обучения.</p>
+            <div class="contact-actions">
+                <a class="btn primary" href="https://t.me/zxaced" target="_blank" rel="noreferrer">@zxaced</a>
+            </div>
+        </div>
+        <div class="contact-badge">
+            <span>Проекты open-source</span>
+            <span>UTC+3</span>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2025 Лёва. Холод и код.</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+</html>
